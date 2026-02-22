@@ -1,0 +1,166 @@
+.navbar-brand img {
+    width: 150px;      
+    height: auto;
+}
+/* Navigation */
+
+.navbar-nav .nav-link{
+    color: #181717;
+    transition: 0.3s;
+    font-size: 1.1rem;
+}
+
+.navbar-nav .nav-link:hover{
+    color: #7a7a7c;
+    text-decoration: underline;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.5s;
+}
+.navbar-nav .nav-link:hover {
+  color: #7da5c7;
+}
+
+.my-logo {
+    height: 12px;
+    width: auto;
+}
+
+
+/* Hero */
+.hero-img {
+    width: 450px;
+    height: auto;   
+}
+
+section.hero {
+  background-color: #6e8ed1; 
+}
+
+section [class^="container"] {
+  padding: 4rem 2rem;
+}
+@media screen and (min-width: 1024px) {
+  section [class^="container"] {
+    padding: 4rem;
+  }
+  nav [class^="container"] {
+    padding: 0 4rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+}
+
+section.hero {
+  padding-top: 72px;
+}
+@media screen and (max-width: 576px) {
+  section.hero {
+    text-align: center;
+  }
+  section.hero .img-fluid {
+    width: 80%;
+  }
+}
+
+
+/* Service */
+section:not(:first-of-type) {
+  text-align: center;
+}
+
+section.services i {
+  font-size: 2rem;
+  margin: 1rem auto 0;
+  border: 2px solid #000000;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5a841;
+}
+
+section .card {
+  border: 2px solid #000000;
+  box-shadow: 4px 4px #000000;
+  transition: all 0.4s;
+}
+
+section .card {
+  max-width: 30rem;
+  margin-inline: auto;
+}
+
+
+/* about me */
+@media screen and (min-width: 1024px) {
+  section.about .container {
+    width: 75%;
+  }
+}
+
+section:nth-child(2n) {
+  background-color: #ecf2ff;
+}
+
+/* Portfolio */
+section.projects .card {
+  max-width: 17rem;
+  text-align: left;
+}
+
+.btn-outline-dark {
+  border: 2px solid #4889a7;
+  box-shadow: 4px 4px #164e74;
+  transition: all 0.4s;
+}
+
+.btn-outline-dark:hover {
+  box-shadow: 4px 4px #93aee7;
+}
+
+/* Testimonials */
+section.testimonials .container {
+  width: 75%;
+}
+
+section.testimonials .carousel-control-prev,
+section.testimonials .carousel-control-next {
+  width: 5%;
+}
+section.testimonials .carousel-item p {
+  max-width: 80%;
+}
+
+section.testimonials .carousel.carousel-fade .carousel-item {
+  transition: opacity 0.5s;
+}
+
+section.testimonials .carousel-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Contact */
+section.contact .social-media a {
+  padding: 0 0.5rem;
+  font-size: 1.3rem;
+}
+a {
+  color: #000000;
+  text-decoration: none;
+  transition: all .3s;
+}
+a:not(.btn):hover {
+  color: #f5a841;
+}
+
